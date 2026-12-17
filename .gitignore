@@ -1,1 +1,4 @@
 target
+
+# Maven settings contain Nexus credentials and must stay out of version control.
+pluginData/_Self/mavenSettings/settings.xml
