@@ -24,6 +24,12 @@ public class WelcomerTest {
 		assertThat(welcomer.sayWelcome(), containsString("hunter"));
 		assertThat(welcomer.sayFarewell(), containsString("hunter"));
 	}
+
+	@Test
+	public void welcomerSaysReplyContainingHunter() {
+		assertThat(welcomer.sayReply(), containsString("hunter"));
+	}
+
 	@Test
 	public void welcomerSaysSilver(){
 		assertThat(welcomer.sayNeedGold(), containsString("gold"));
